@@ -1,0 +1,38 @@
+# PHP
+/vendor/
+/composer.lock
+
+# Node
+/node_modules/
+/npm-debug.log*
+/yarn-error.log*
+
+# Environment
+.env
+.env.*
+
+# Logs
+*.log
+logs/
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Uploads and runtime
+/uploads/
+/storage/
+/tmp/
+
+# Database
+*.sqlite
+
+# Build artifacts
+dist/
+build/
+
+# Misc
+*.bak
+*.swp

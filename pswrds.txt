@@ -1,0 +1,9 @@
+USER / Student
+Email id : johnny@gmail.com
+Passowrd : Test@123
+Empid : EMP10806121 (in case of password recovery)
+
+ADMIN
+For hod login click on the hod login then provide username and password
+Email id : hod
+Passowrd : Test@12345
